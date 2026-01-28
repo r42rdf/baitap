@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Liên hệ - Trung tâm Dạy Nghề</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="nav">
+          <a class="brand" href="index.html">
+            <span class="brand-badge"></span>
+            <span>Trung tâm Dạy Nghề</span>
+          </a>
+
+          <div class="mobile-row">
+            <button id="btnMenu" class="btn">Menu</button>
+          </div>
+
+          <nav class="menu">
+            <a data-nav href="index.html">Trang chủ</a>
+            <a data-nav href="gioi-thieu.html">Giới thiệu</a>
+            <a data-nav href="he-dao-tao.html">Hệ đào tạo</a>
+            <a data-nav href="tin-tuc.html">Tin tức</a>
+            <a data-nav href="tuyen-sinh.html">Tuyển sinh</a>
+            <a data-nav href="lien-he.html">Liên hệ</a>
+            <a class="btn" href="tuyen-sinh.html">Đăng ký</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Liên hệ</h2>
+          <span>Chúng tôi luôn sẵn sàng hỗ trợ</span>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <h3>📍 Thông tin liên hệ</h3>
+            <p>
+              📌 Địa chỉ: (bạn điền địa chỉ)<br />
+              ☎ Hotline: 0900 000 000<br />
+              📧 Email: contact@daynghe.vn<br />
+              ⏰ Giờ làm việc: 8:00 – 20:00
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>✍️ Gửi tin nhắn</h3>
+            <form
+              onsubmit="
+                event.preventDefault();
+                alert('Đã gửi liên hệ!');
+              "
+              style="display: grid; gap: 10px; margin-top: 10px"
+            >
+              <input
+                placeholder="Họ và tên"
+                required
+                style="
+                  padding: 12px;
+                  border-radius: 12px;
+                  border: 1px solid rgba(255, 255, 255, 0.12);
+                  background: rgba(255, 255, 255, 0.03);
+                  color: #fff;
+                "
+              />
+              <input
+                placeholder="Email / Số điện thoại"
+                required
+                style="
+                  padding: 12px;
+                  border-radius: 12px;
+                  border: 1px solid rgba(255, 255, 255, 0.12);
+                  background: rgba(255, 255, 255, 0.03);
+                  color: #fff;
+                "
+              />
+              <textarea
+                rows="4"
+                placeholder="Nội dung liên hệ"
+                style="
+                  padding: 12px;
+                  border-radius: 12px;
+                  border: 1px solid rgba(255, 255, 255, 0.12);
+                  background: rgba(255, 255, 255, 0.03);
+                  color: #fff;
+                "
+              ></textarea>
+              <button class="btn">Gửi</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div><b>Trung tâm Dạy Nghề</b> • Kết nối – Đồng hành</div>
+        <div>© 2026</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Thông báo Tuyển sinh - Trung tâm Dạy Nghề</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="nav">
+          <a class="brand" href="index.html"
+            ><span class="brand-badge"></span><span>Trung tâm Dạy Nghề</span></a
+          >
+          <div class="mobile-row">
+            <button id="btnMenu" class="btn" type="button">Menu</button>
+            <a class="btn" href="tuyen-sinh.html">Đăng ký</a>
+          </div>
+          <nav class="menu">
+            <a data-nav href="index.html">Trang chủ</a>
+            <a data-nav href="gioi-thieu.html">Giới thiệu</a>
+            <a data-nav href="he-dao-tao.html">Hệ đào tạo</a>
+            <a data-nav href="tin-tuc.html">Tin tức</a>
+            <a data-nav href="tuyen-sinh.html">Tuyển sinh</a>
+            <a data-nav href="lien-he.html">Liên hệ</a>
+            <a class="btn" href="tuyen-sinh.html">Đăng ký ngay</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Thông báo Tuyển sinh</h2>
+          <span>Nhận hồ sơ: 01/02 – 25/02</span>
+        </div>
+
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Ngành</th>
+              <th>Thời lượng</th>
+              <th>Lịch học</th>
+              <th>Khai giảng</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lập trình Web cơ bản</td>
+              <td>8–12 tuần</td>
+              <td>T2-4-6 (tối)</td>
+              <td>05/02</td>
+            </tr>
+            <tr>
+              <td>Thiết kế đồ hoạ</td>
+              <td>6–10 tuần</td>
+              <td>T3-5-7 (tối)</td>
+              <td>12/02</td>
+            </tr>
+            <tr>
+              <td>Tin học văn phòng</td>
+              <td>4–6 tuần</td>
+              <td>Cuối tuần</td>
+              <td>19/02</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div style="height: 14px"></div>
+
+        <div class="grid">
+          <div class="card" style="grid-column: span 2">
+            <h3>Form đăng ký tư vấn</h3>
+            <p>
+              Điền thông tin, trung tâm sẽ liên hệ lại trong giờ hành chính.
+            </p>
+
+            <form
+              onsubmit="
+                event.preventDefault();
+                alert('Đã gửi đăng ký!');
+              "
+              style="margin-top: 12px; display: grid; gap: 10px"
+            >
+              <input
+                required
+                placeholder="Họ và tên"
+                style="
+                  padding: 12px 14px;
+                  border-radius: 12px;
+                  border: 1px solid rgba(255, 255, 255, 0.12);
+                  background: rgba(255, 255, 255, 0.03);
+                  color: #e8ecff;
+                  outline: none;
+                "
+              />
+              <input
+                required
+                placeholder="Số điện thoại"
+                style="
+                  padding: 12px 14px;
+                  border-radius: 12px;
+                  border: 1px solid rgba(255, 255, 255, 0.12);
+                  background: rgba(255, 255, 255, 0.03);
+                  color: #e8ecff;
+                  outline: none;
+                "
+              />
+              <select
+                requiredstyle="padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);color:#e8ecff;outline:none;"
+              >
+                <option value="" selected disabled>Chọn ngành muốn học</option>
+                <option>Lập trình Web</option>
+                <option>Thiết kế đồ hoạ</option>
+                <option>Tin học văn phòng</option>
+              </select>
+              <textarea
+                rows="4"
+                placeholder="Mục tiêu học / thời gian rảnh..."
+                style="
+                  padding: 12px 14px;
+                  border-radius: 12px;
+                  border: 1px solid rgba(255, 255, 255, 0.12);
+                  background: rgba(255, 255, 255, 0.03);
+                  color: #e8ecff;
+                  outline: none;
+                "
+              ></textarea>
+
+              <button class="btn" type="submit">Gửi đăng ký</button>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3>Hồ sơ cần chuẩn bị</h3>
+            <p>
+              • CCCD/CMND (photo) <br />• 2 ảnh 3x4 <br />• Đơn đăng ký (tại
+              trung tâm)
+            </p>
+            <div class="meta">
+              <span class="badge">Hỗ trợ: 0900 000 000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div><b>Trung tâm Dạy Nghề</b> • Email: contact@yourcenter.vn</div>
+        <div>© 2026. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
